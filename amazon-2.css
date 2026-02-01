@@ -1,0 +1,147 @@
+.nav-1{
+     background-color: black;
+     display: flex;
+     align-items: center;
+     justify-content: space-around;
+     width: 100vw;
+     height: 80px;
+     color: white;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.box-3{
+     display: flex;
+     flex-direction: row;
+}
+.box-3 #searchbar{
+     width: 400px;
+     padding: 2px;
+     height: 20px;
+     
+}
+.box-3 .search-icon input{
+     background-color: orange;
+     padding: 3px;
+     height: 23px;
+     width: 50px;
+}
+.all option{
+    padding: 2px;
+     height: 20px;
+     width: fit-content;
+     background-color: antiquewhite;
+     font-weight: 600px;
+     color: black;
+}
+
+.hero-section {
+     background-size: cover;
+     display: flex;
+     /* position: absolute; */
+     
+     
+     
+}
+.first-pic-box{
+     display: flex;
+     flex-direction: row;
+     width: auto;
+     height: auto;
+
+     
+     
+}
+.first-pic-box div{
+      width: 350px;
+      height: 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+       
+      align-items: center;
+      border: 1px solid black;
+}
+.first-pic-box p{
+     color: blue;
+     font-size: 15px;
+     padding: 10px;
+}
+.first-pic-box div img{
+        width: 150px;
+        height: 120px;
+
+}
+.first-pic-box h4{
+     padding: 10px;
+     color: red;
+}
+.pic-11{
+     width: 300px;
+     height: 400px;
+     display: flex;
+     justify-content: start;
+     align-items: center;
+
+}
+.pic-11 div{
+     width: 250px;
+     height: auto;
+     display: flex;
+     flex-direction: column;
+     background-color: rgb(241, 235, 235);
+}
+.pic-11 div img{
+     width: 150px;
+     height:  150px;
+     padding: 15px;
+}
+
+.f-pic-box{
+     width: fit-content;
+     height:auto;
+    display: flex;
+     justify-content: space-between;
+     flex-wrap: wrap;
+}
+
+button{
+     height: 28px;
+     width: 10%;
+     background-color: yellow;
+     margin-bottom: 20px;
+     border-radius: 0%;
+}
+body{
+     background-color: whitesmoke;
+}
+.end-sec{
+     height: auto;
+     width: auto;
+     background-color: black;
+     color: white;
+}
+.fot{
+     display: flex;
+     height: auto;
+     width: auto;
+     background-color: black;
+     color:white;
+     
+}
+.cvn{
+     text-align: center;
+     justify-content: center;
+     
+}
+.te{
+     height: auto;
+     width: auto;
+     background-color: grey;
+}
+
+.ayan{
+     background-color: palegreen;
+}
